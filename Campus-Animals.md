@@ -1,5 +1,3 @@
-# Campus Animals
-
 Campus Animals is a profiling application and a database intently created to keep track of the animals residing in the University of the Philippines Diliman Campus. 
 
 **_Group Number: 4_ <br/>**
