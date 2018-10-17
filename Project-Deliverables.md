@@ -12,6 +12,6 @@
 > [Campus Animals - 4.0 - View Profile.pdf](https://github.com/arixnnegallardo/CampusAnimals/blob/master/Campus%20Animals%20-%204.0%20-%20View%20Profile.pdf)<br />
 > [Group 4 - Campus Animals - Analysis Model.pdf](https://github.com/arixnnegallardo/CampusAnimals/blob/master/Group%204%20-%20Campus%20Animals%20-%20Analysis%20Model.pdf)
 # 03 - Design Engineering
-> design-engineering
+> [Campus Animals - User Interface Design.pdf](https://github.com/arixnnegallardo/CampusAnimals/blob/master/Campus%20Animals%20-%20User%20Interface%20Design.pdf)
 # 04 - Software Testing
 > software-testing
