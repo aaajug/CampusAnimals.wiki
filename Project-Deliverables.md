@@ -4,7 +4,7 @@
 > [Group 4 - Campus Animals - Data Gathering.pdf](https://drive.google.com/file/d/1zu6mptSbLaq2mrba1WnKuC1hTlsZ9y12/view) <br />
 > [Group 4 - Campus Animals - Use Case Model.pdf](https://drive.google.com/open?id=1iiVMPCX2KETJQEugQnc47xnVsKFP2UHY)<br />
 <br /> 
-_Use Case Specifications_<br />
+_Use Case Specifications<br />
 
 > [Campus Animals - 1.0 - Generate Summary Report.pdf](https://github.com/arixnnegallardo/CampusAnimals/blob/master/Campus%20Animals%20-%201.0%20-%20Generate%20Summary%20Report.pdf)<br />
 > [Campus Animals - 2.0 - Maintain Profiles.pdf](https://github.com/arixnnegallardo/CampusAnimals/blob/master/Campus%20Animals%20-%202.0%20-%20Maintain%20Profiles.pdf)<br /> 
