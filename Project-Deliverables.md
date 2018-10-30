@@ -20,7 +20,6 @@ Use Case Specifications <br />
 > [Campus Animals - User Interface Design.pdf](https://github.com/arixnnegallardo/CampusAnimals/blob/master/Campus%20Animals%20-%20User%20Interface%20Design.pdf) <br />
 > [Campus Animals - Data Design.pdf](https://github.com/arixnnegallardo/CampusAnimals/blob/master/Campus%20Animals%20-%20Data%20Design.pdf) 
 <br />
-<br />
 Program Specification Documents <br />
 
 > [Campus Animals - Edit Attributes of a Profile.pdf](https://github.com/arixnnegallardo/CampusAnimals/blob/master/Campus%20Animals%20-%20Edit%20Attributes%20of%20a%20Profile.pdf) <br />
