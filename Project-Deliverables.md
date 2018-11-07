@@ -24,5 +24,8 @@ Program Specification Documents <br />
 
 > [Campus Animals - Edit Attributes of a Profile.pdf](https://github.com/arixnnegallardo/CampusAnimals/blob/master/Campus%20Animals%20-%20Edit%20Attributes%20of%20a%20Profile.pdf) <br />
 > [Campus Animals - Add Attributes of a Profile.pdf](https://github.com/arixnnegallardo/CampusAnimals/blob/master/Campus-Animals-Add-Attributes-of-a-Profile.pdf)
+
+<br />
+> [Campus Animals - Architectural Design.pdf](https://github.com/arixnnegallardo/CampusAnimals/blob/master/Campus%20Animals%20-%20Architectural%20Design.pdf)
 # 04 - Software Testing
 > software-testing
