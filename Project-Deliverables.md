@@ -28,7 +28,7 @@ Program Specification Documents <br />
 <br />
 <br />
 
-h
+[Campus Animals - Architectural Design.pdf](https://github.com/arixnnegallardo/CampusAnimals/blob/master/Campus%20Animals%20-%20Architectural%20Design.pdf)
 
 <br />
 
