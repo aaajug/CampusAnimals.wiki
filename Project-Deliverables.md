@@ -26,6 +26,7 @@ Program Specification Documents <br />
 > [Campus Animals - Add Attributes of a Profile.pdf](https://github.com/arixnnegallardo/CampusAnimals/blob/master/Campus-Animals-Add-Attributes-of-a-Profile.pdf)
 
 <br />
+<br />
 > [Campus Animals - Architectural Design.pdf](https://github.com/arixnnegallardo/CampusAnimals/blob/master/Campus%20Animals%20-%20Architectural%20Design.pdf)
 
 <br />
