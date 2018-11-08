@@ -27,7 +27,7 @@ Program Specification Documents <br />
 
 <br />
 
-[Campus Animals - Architectural Design.pdf](https://github.com/arixnnegallardo/CampusAnimals/blob/master/Campus%20Animals%20-%20Architectural%20Design.pdf)
+> [Campus Animals - Architectural Design.pdf](https://github.com/arixnnegallardo/CampusAnimals/blob/master/Campus%20Animals%20-%20Architectural%20Design.pdf)
 
 # 04 - Software Testing
 > software-testing
