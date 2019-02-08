@@ -3,8 +3,8 @@
 <br> <br>
 
 Sprint 1 <br>
-[Code Reviews]<br>
-Reviewer: Arianne Gallardo <br>
+&nbsp;&nbsp;&nbsp;[Code Reviews]<br>
+&nbsp;&nbsp;&nbsp;Reviewer: Arianne Gallardo <br>
 > [Code Review (Database)](https://github.com/arixnnegallardo/CampusAnimals/blob/master/Code%20Review%20(Database).pdf)
 > [Sprint Reviews](https://drive.google.com/file/d/13b1T_fnOL3fM4EQOAlpq2l3csnP_tfh4/view?usp=sharing)
 <br />
