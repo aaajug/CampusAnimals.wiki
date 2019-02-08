@@ -8,9 +8,9 @@ Sprint 1 <br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; > [Code Review (Database)](https://github.com/arixnnegallardo/CampusAnimals/blob/master/Code%20Review%20(Database).pdf) <br><br>
 &nbsp;&nbsp;&nbsp;&nbsp;Reviewer: Chris Yabut <br>
 
-> [Sprint Reviews](https://drive.google.com/file/d/13b1T_fnOL3fM4EQOAlpq2l3csnP_tfh4/view?usp=sharing)
+> [Sprint 1- Sprint Review Checklist-Campus Animals.pdf](https://drive.google.com/file/d/13b1T_fnOL3fM4EQOAlpq2l3csnP_tfh4/view?usp=sharing)
 
-> [Sprint Retrospect](https://drive.google.com/file/d/1ShH2e3_n6mc71eJ7LUUWA9VGVMh4pAqE/view?usp=sharing)
+> [4.0 Sprint Retrospect.pdf](https://drive.google.com/file/d/1ShH2e3_n6mc71eJ7LUUWA9VGVMh4pAqE/view?usp=sharing)
 
 # 02 - Requirements Engineering
 > [Group 4 - Campus Animals - Data Gathering.pdf](https://drive.google.com/file/d/1zu6mptSbLaq2mrba1WnKuC1hTlsZ9y12/view) <br />
