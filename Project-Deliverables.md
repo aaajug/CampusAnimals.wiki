@@ -1,6 +1,6 @@
 # 01 - Project Documents
 > [Campus Animals - RTM.ods](https://github.com/arixnnegallardo/CampusAnimals/blob/master/Campus%20Animals%20-%20RTM.ods)
-<br /> <br>
+<br> <br>
 Sprint 1 <br />
 [Code Reviews]<br />
 Reviewer: Arianne Gallardo <br>
