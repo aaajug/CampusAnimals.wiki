@@ -7,6 +7,14 @@ Sprint 1 <br>
 &nbsp;&nbsp;&nbsp;&nbsp;Reviewer: Arianne Gallardo <br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; > [Code Review (Database)](https://github.com/arixnnegallardo/CampusAnimals/blob/master/Code%20Review%20(Database).pdf) <br><br>
 &nbsp;&nbsp;&nbsp;&nbsp;Reviewer: Chris Yabut <br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; > [Code Review (controller) - animalprofile_controller](https://github.com/arixnnegallardo/CampusAnimals/blob/master/2.0%20Code%20Review%20-%20animalprofile_controller.pdf) <br> 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; > [Code Review (controller) - viewprofiles_controller](https://github.com/arixnnegallardo/CampusAnimals/blob/master/2.0%20Code%20Review%20-%20viewprofiles_controller.pdf) <br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; > [Code Review (controller) - animalprofiles_controller](https://github.com/arixnnegallardo/CampusAnimals/blob/master/2.0%20Code%20Review%20-%20animalprofiles_controller.pdf) <br> 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; > [Code Review (view) - show.html.erb](https://github.com/arixnnegallardo/CampusAnimals/blob/master/2.0%20Code%20Review%20-%20show.html.erb.pdf) <br> 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; > [Code Review (view) - index.html.erb](https://github.com/arixnnegallardo/CampusAnimals/blob/master/2.0%20Code%20Review%20-%20index.html.erb.pdf) <br> 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; > [Code Review (view) - _form.html.erb](https://github.com/arixnnegallardo/CampusAnimals/blob/master/2.0%20Code%20Review%20-%20_form.html.erb.pdf)
+
+
 
 > [Sprint 1- Sprint Review Checklist-Campus Animals.pdf](https://drive.google.com/file/d/13b1T_fnOL3fM4EQOAlpq2l3csnP_tfh4/view?usp=sharing)
 
