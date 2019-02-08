@@ -5,7 +5,7 @@
 Sprint 1 <br>
 &nbsp;&nbsp;&nbsp;&nbsp;[Code Reviews]<br>
 &nbsp;&nbsp;&nbsp;&nbsp;Reviewer: Arianne Gallardo <br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;> [Code Review (Database)](https://github.com/arixnnegallardo/CampusAnimals/blob/master/Code%20Review%20(Database).pdf) <br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; > [Code Review (Database)](https://github.com/arixnnegallardo/CampusAnimals/blob/master/Code%20Review%20(Database).pdf) <br>
 > [Sprint Reviews](https://drive.google.com/file/d/13b1T_fnOL3fM4EQOAlpq2l3csnP_tfh4/view?usp=sharing)
 <br />
 > [Sprint Retrospect](https://drive.google.com/file/d/1ShH2e3_n6mc71eJ7LUUWA9VGVMh4pAqE/view?usp=sharing)
