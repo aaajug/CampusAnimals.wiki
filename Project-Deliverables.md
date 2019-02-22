@@ -1,6 +1,7 @@
 # 01 - Project Documents
 > [Campus Animals - RTM.ods](https://github.com/arixnnegallardo/CampusAnimals/blob/master/Campus%20Animals%20-%20RTM.ods)
-<br> <br>
+<br> 
+
 
 SPRINT 1 <br>
 > [Code Reviews]<br>
@@ -29,9 +30,9 @@ SPRINT 2 <br>
 
 
 
-> [Sprint 2- Sprint Review Checklist-CampusAnimals.odt.pdf](https://github.com/arixnnegallardo/CampusAnimals/blob/master/Sprint%202-%20Sprint%20Review%20Checklist-CampusAnimals.odt.pdf)
+> [Sprint Reviews] <br> [Sprint 2- Sprint Review Checklist-CampusAnimals.odt.pdf](https://github.com/arixnnegallardo/CampusAnimals/blob/master/Sprint%202-%20Sprint%20Review%20Checklist-CampusAnimals.odt.pdf)
 
-> [4.0 Sprint Retrospect (sprint 2).pdf](https://github.com/arixnnegallardo/CampusAnimals/blob/master/4.0%20Sprint%20Retrospect%20(sprint%202).pdf)
+> [Sprint Retrospect]  <br> [4.0 Sprint Retrospect (sprint 2).pdf](https://github.com/arixnnegallardo/CampusAnimals/blob/master/4.0%20Sprint%20Retrospect%20(sprint%202).pdf)
 
 # 02 - Requirements Engineering
 > [Group 4 - Campus Animals - Data Gathering.pdf](https://drive.google.com/file/d/1zu6mptSbLaq2mrba1WnKuC1hTlsZ9y12/view) <br />
