@@ -2,7 +2,7 @@
 > [Campus Animals - RTM.ods](https://github.com/arixnnegallardo/CampusAnimals/blob/master/Campus%20Animals%20-%20RTM.ods)
 <br> <br>
 
-Sprint 1 <br>
+SPRINT 1 <br>
 > [Code Reviews]<br>
 &nbsp;&nbsp;&nbsp;&nbsp;Reviewer: Arianne Gallardo <br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; > [Code Review (Database)](https://github.com/arixnnegallardo/CampusAnimals/blob/master/Code%20Review%20(Database).pdf) <br><br>
@@ -19,6 +19,19 @@ Sprint 1 <br>
 > [Sprint 1- Sprint Review Checklist-Campus Animals.pdf](https://drive.google.com/file/d/13b1T_fnOL3fM4EQOAlpq2l3csnP_tfh4/view?usp=sharing)
 
 > [4.0 Sprint Retrospect.pdf](https://drive.google.com/file/d/1ShH2e3_n6mc71eJ7LUUWA9VGVMh4pAqE/view?usp=sharing)
+
+
+SPRINT 2 <br>
+> [Code Reviews]<br>
+&nbsp;&nbsp;&nbsp;&nbsp;Reviewer: Arianne Gallardo <br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; > [Code Review (database.yml)](https://github.com/arixnnegallardo/CampusAnimals/blob/master/Code%20Review%20(database.yml).pdf) <br><br>
+&nbsp;&nbsp;&nbsp;&nbsp;Reviewer: Chris Yabut <br>
+
+
+
+> [Sprint 2- Sprint Review Checklist-CampusAnimals.odt.pdf](https://github.com/arixnnegallardo/CampusAnimals/blob/master/Sprint%202-%20Sprint%20Review%20Checklist-CampusAnimals.odt.pdf)
+
+> [4.0 Sprint Retrospect (sprint 2).pdf](https://github.com/arixnnegallardo/CampusAnimals/blob/master/4.0%20Sprint%20Retrospect%20(sprint%202).pdf)
 
 # 02 - Requirements Engineering
 > [Group 4 - Campus Animals - Data Gathering.pdf](https://drive.google.com/file/d/1zu6mptSbLaq2mrba1WnKuC1hTlsZ9y12/view) <br />
