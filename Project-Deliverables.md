@@ -28,6 +28,15 @@ SPRINT 2 <br>
 &nbsp;&nbsp;&nbsp;&nbsp;Reviewer: Arianne Gallardo <br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; > [Code Review (database.yml)](https://github.com/arixnnegallardo/CampusAnimals/blob/master/Code%20Review%20(database.yml).pdf) <br><br>
 &nbsp;&nbsp;&nbsp;&nbsp;Reviewer: Chris Yabut <br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; > [Code Review (view) - _addform.html.erb](https://github.com/arixnnegallardo/CampusAnimals/blob/master/2.0%20Code%20Review%20-%20_addform.html.erb.pdf) <br> 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; > [Code Review (view) - _originalform.html.erb](https://github.com/arixnnegallardo/CampusAnimals/blob/master/2.0%20Code%20Review%20-%20_originalform.html.erb.pdf) <br> 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; > [Code Review (view) - _profiles.html.erb](https://github.com/arixnnegallardo/CampusAnimals/blob/master/2.0%20Code%20Review%20-%20_profiles.html.erb.pdf) <br> 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; > [Code Review (view) - _profilespartial.html.erb](https://github.com/arixnnegallardo/CampusAnimals/blob/master/2.0%20Code%20Review%20-%20_profilespartial.html.erb.pdf) <br> 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; > [Code Review (view) - _show.html.erb](https://github.com/arixnnegallardo/CampusAnimals/blob/master/2.0%20Code%20Review%20-%20_show.html.erb.pdf) <br> 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; > [Code Review (view) - _create.js.erb](https://github.com/arixnnegallardo/CampusAnimals/blob/master/2.0%20Code%20Review%20-%20_create.js.erb.pdf) <br> 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; > [Code Review (view) - _edit.js.erb](https://github.com/arixnnegallardo/CampusAnimals/blob/master/2.0%20Code%20Review%20-%20_edit.js.erb.pdf) <br> 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; > [Code Review (view) - _show.js.erb](https://github.com/arixnnegallardo/CampusAnimals/blob/master/2.0%20Code%20Review%20-%20_show.js.erb.pdf) <br> 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; > [Code Review (view) - viewprofiles/_show.js.erb](https://github.com/arixnnegallardo/CampusAnimals/blob/master/2.0%20Code%20Review%20-%20viewprofiles__show.js.erb.pdf)
 
 
 
