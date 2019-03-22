@@ -55,7 +55,6 @@ SPRINT 3 <br>
 SPRINT 4 <br>
 > [Code Reviews]<br>
 &nbsp;&nbsp;&nbsp;&nbsp;Reviewer: Chris Yabut <br>
-
 &nbsp;&nbsp;&nbsp;&nbsp;Reviewer: Arianne Gallardo<br>
 
 > [Sprint Reviews] <br> [ Sprint 3- Sprint Review Checklist-CampusAnimals.pdf ](https://github.com/arixnnegallardo/CampusAnimals/blob/master/Sprint%204-%20Sprint%20Review%20Checklist-Campus%20Animals.pdf)
